@@ -1,0 +1,15 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+*.bak
+.vscode/
+.idea/
+
+# Local notes / temp
+*.local.*
+.env
+.env.*
